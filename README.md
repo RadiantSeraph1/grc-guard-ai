@@ -248,3 +248,10 @@ cd frontend && npm run build && npm run lint
 - Local Evidence mode lets the app run without external LLM calls.
 - Migrating from an older build? Stale demo databases are backed up to
   `backend/_demo_db_backup/` and the app regenerates an empty database.
+
+## License
+
+Copyright 2026 Samuel Maclar
+
+Licensed under the [Apache License, Version 2.0](LICENSE). You may use, modify,
+and distribute this project under the terms of that license.
